@@ -1,0 +1,14 @@
+{
+    "id": "ThroughTheScenery",
+    "name": "Through the Scenery",
+    "display_name": "穿过风景",
+    "author": ["FireFish"],
+    "description": "15 custom jokers: Clock Tower, Great Pyramid, Ancient Village, Danxia, Lava Lake, Flight Delay Insurance, In-Flight Pastry, London Eye, Souvenir Ticket, Terminator, Flower Dome, Atlas, Rainbow, Viewfinder, Merlion.",
+    "prefix": "scenery",
+    "main_file": "ThroughTheScenery.lua",
+    "badge_colour": "8a7a5c",
+    "dependencies": [
+        "Steamodded (>=1.0.0~ALPHA-1225a)"
+    ],
+    "version": "1.0.0"
+}
